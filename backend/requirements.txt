@@ -1,0 +1,53 @@
+# ==========================================
+# FINAL REQUIREMENTS FOR RENDER DEPLOYMENT
+# ==========================================
+
+# Core Django & DRF
+Django>=5.0
+djangorestframework
+djangorestframework_simplejwt
+django-cors-headers
+
+# Database
+dj-database-url
+psycopg2-binary
+
+# Environment & Config
+python-dotenv
+django-environ
+
+# Authentication, OAuth & 2FA
+django-allauth
+django-otp
+PyOTP
+qrcode[pil]
+
+# Email & HTTP Requests
+requests
+
+# Server & Static Files
+gunicorn
+whitenoise
+
+# Document & Data Processing (PDFs, Word, Excel)
+pypdf
+pdfplumber
+python-docx
+PyPDF2
+reportlab
+openpyxl
+PyMuPDF
+
+# Translation, TTS, Speech & Audio Utilities
+deep-translator
+edge-tts
+gTTS
+SpeechRecognition
+pydub
+fpdf2==2.7.7
+
+# Background Tasks
+celery
+django-celery-results
+python-multipart
+qrcode
